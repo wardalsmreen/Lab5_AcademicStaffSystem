@@ -1,0 +1,14 @@
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\AcademicStaffSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\AcademicStaffSystem.AssemblyInfoInputs.cache
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\AcademicStaffSystem.AssemblyInfo.cs
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\AcademicStaffSystem.csproj.CoreCompileInputs.cache
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\bin\Debug\net9.0\AcademicStaffSystem.exe
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\bin\Debug\net9.0\AcademicStaffSystem.deps.json
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\bin\Debug\net9.0\AcademicStaffSystem.runtimeconfig.json
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\bin\Debug\net9.0\AcademicStaffSystem.dll
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\bin\Debug\net9.0\AcademicStaffSystem.pdb
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\AcademicStaffSystem.dll
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\refint\AcademicStaffSystem.dll
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\AcademicStaffSystem.pdb
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\AcademicStaffSystem.genruntimeconfig.cache
+E:\Programming\C#\Labs\AcademicStaffSystem\AcademicStaffSystem\obj\Debug\net9.0\ref\AcademicStaffSystem.dll
